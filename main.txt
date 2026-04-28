@@ -1,0 +1,8 @@
+Project: Git Learning Lab
+Owner: [Your Name]
+Status: Development
+
+--- Change Log ---
+1. Initialized project structure.
+2. Created .gitignore and .env.example.
+3. Testing git reset commands.
