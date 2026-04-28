@@ -1,0 +1,12 @@
+secret.txt
+*.log
+/config/
+# ignore
+# *.txt
+
+# dir1/
+dir3/*
+!dir3/.gitkeep
+
+.env*
+!.env.example

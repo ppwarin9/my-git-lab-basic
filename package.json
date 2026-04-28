@@ -1,0 +1,22 @@
+{
+  "name": "my-awesome-app",
+  "version": "1.0.0",
+  "description": "โปรเจกต์เริ่มต้นด้วย TypeScript",
+  "main": "dist/app.js",
+  "scripts": {
+    "start": "node dist/app.js",
+    "dev": "ts-node-dev --respawn app.ts",
+    "build": "tsc"
+  },
+  "keywords": [],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "ts-node-dev": "^2.0.0",
+    "@types/node": "^20.0.0"
+  }
+}
