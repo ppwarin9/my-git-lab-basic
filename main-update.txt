@@ -1,0 +1,11 @@
+# Project Update Log: my-git-lab
+Date: 2026-04-28
+Status: Phase 2 - Feature Integration
+
+--- รายการอัปเดต ---
+1. เพิ่มไฟล์ feature a, b และ c เข้าสู่ระบบ
+2. เชื่อมต่อ Repository กับ GitHub สำเร็จ
+3. แก้ไขปัญหา Permission (safe.directory) เรียบร้อยแล้ว
+4. เตรียมพร้อมสำหรับการ Merge Branch
+
+Next Step: ทำการรวมกิ่ง feat/dark-mode เข้ากับ main
